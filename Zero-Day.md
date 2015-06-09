@@ -1,0 +1,1 @@
+http://en.wikipedia.org/wiki/Zero-day_%28computing%29
